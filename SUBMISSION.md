@@ -2,7 +2,7 @@ Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: Om Nayak
 Institution & Roll Identifier: VIT(Vellore)|23BCE0466 
 GitHub Repository Link: https://github.com/MinionHub06/yubi-challenge-bond-pricing.git
-Target Commit Hash: [SHA]
+Target Commit Hash: 253ab7cd0d23b82a2e922736277ae736bc6f8b3a
 
 ### 1. Problem Definition
 Price bonds **deterministically** at portfolio scale: term sheets (any day count, frequency, stub, EOM rule, holiday calendar) become cash flows, and quotes (clean, dirty, yield, spread) convert into each other and into risk. The engine also models the **price elasticity of demand**: how investor demand for an issue responds to price.

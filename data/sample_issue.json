@@ -1,0 +1,11 @@
+{
+ "bond_id": "NEWISSUE-2031",
+ "issue_date": "2026-12-08",
+ "maturity_date": "2031-12-08",
+ "coupon_rate": "7.40",
+ "frequency": "1",
+ "day_count": "ACT/ACT-ISDA",
+ "calendar": "IN",
+ "yield_convention": "XIRR",
+ "issue_size_units": 12000
+}
